@@ -21,6 +21,7 @@ We may want to version assets if possible as well.
 - all things Hugo
 ### - asset deployment process
 - how do we deploy various parts of the site, where to, etc
+- EV code signing EXEs
 ### - people assets
 - who is part of the team, what is our churn?
 ### - process updates
