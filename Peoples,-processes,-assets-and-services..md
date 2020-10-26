@@ -21,3 +21,6 @@ The goal of this page is to list and describe the people, processes, assets and 
 ###  asset: smtp service
 ###  process: license recovery
 ###  process: license validation
+###  onboarding
+### offboarding
+### security processes
