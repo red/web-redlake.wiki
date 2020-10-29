@@ -11,14 +11,21 @@ We may want to version assets if possible as well.
 
 ## assets
 
+What is the difference between these two?
 - asset site design 
 - all things describing the overall design of the site, including it growth path.
+
+What is the difference between these two?
 - asset shop architecture 
 - all things payment flow on our site/end
+
+Ah, I think the first of each "two" is supposed to be a sub-header.
 - asset code
 - All code relating to DiaGrammar. We may split this into "modules", like parse area, input, canvas, menu, export etc.
+
 - asset docker dev images
 - for the website flow we are using docker images via docker-compose. Hard part because we are doing some clever DNS work and the docker-compose YAML have the website's cert in it
+
 - asset static site
 - all things Hugo
 
@@ -49,4 +56,51 @@ We may want to version assets if possible as well.
 - offboarding (limiting access).
 - people leave fairly suddenly. How to deal with that?
 
+------------------------------------------------------
+
+# DiaGrammar
+
+## Code
+
+## Licensing Code
+
+## Build
+
+## Code Signing
+
+## Deployment
+
+
+# Web Site (Redlake DiaGrammar pages)
+
+## Design
+
+## Static Content
+
+## Dynamic Content
+
+## Shopping Cart Integration
+
+## Deployment
+
+## Hosting and Admin
+
+
+# Shopping Cart
+
+## External Services
+
+## Server Integration
+
+
+# Licensing
+
+## External Services
+
+## Server Side
+
+## Client Side
+
+
+# Team
 
