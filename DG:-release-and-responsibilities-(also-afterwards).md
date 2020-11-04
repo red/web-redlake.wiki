@@ -69,6 +69,7 @@ be good to involve 1-2 others.
 
 - Paddle: redlake-tech account
 Title says it all.
+People: Gregg
 
 People: Gregg, after we have it Maarten as backup
 Status: showstopper
@@ -76,6 +77,7 @@ Status: showstopper
 - social media presence: which ones, update frequency, who makes content
 
 People: Maarten, who'd like a feature buddy. Bolek? Toomas?
+Status: after release
 
 - tutorial videos - how far do we want to take that?
 Question for Toomas, Gregg and Maarten
@@ -93,7 +95,12 @@ People: Gregg. Needs secondary
 Status: show stopper
 People: Maarten, Gregg
 
-Examples: Done. Maybe under help as menu item.
+Examples: 
+We have tests, but no things explicitly marked "Examples". We need to get som tests or write some examples.
+Then apply some polish by adding it as menu item under help (at the top).
+
+Status: no showstopper, but makes the product more usable
+People: Toomas, Gregg(?), ....
 
 Paid customer support: after release. Page + email for starters
 
