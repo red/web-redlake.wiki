@@ -88,7 +88,7 @@ Status: showstopper
 People: Toomas, Gregg
 
 - signed exe
-status: done
+status: done (https://github.com/Redlake-Tech/code-signing)
 People: Gregg. Needs secondary
 
 - setting up Redlake-tech Paddle 
