@@ -58,49 +58,123 @@ Ah, I think the first of each "two" is supposed to be a sub-header.
 
 ------------------------------------------------------
 
-# DiaGrammar
+# DiaGrammar (App)
 
 ## Code
 
+- Toomas, with support from Qingtian for Red fixes.
+- ?? Backup dev
+
 ## Licensing Code
+
+- Done. 
+- Uses https://orders.redlake-tech.com/validate.rsp
 
 ## Build
 
+- TBD Define what goes into a release (examples, metagrammars, other files) (Toomas & Gregg)
+- TBD Lock down format (Single EXE, self-extracting zip, zip) (Toomas & Gregg)
+- We can do the first release manually, but then should write a script to automate it.  (Toomas & Gregg)
+
+
 ## Code Signing
 
+Ready.
+
+- Gregg, backup person will need a hardware key. See code-signing repo for details.
+- https://github.com/Redlake-Tech/code-signing
+
+
 ## Deployment
+
+- ?? Does the release just go to Paddle, or somewhere on our server?
+- ?? We should maintain an historical archive. Where?
+- ?? Who does this?
+
+- ?? What is the flow
+-- Call for freeze, test (Gregg)
+-- Sign off on a build of the EXE (Gregg, Toomas)
+-- Gregg signs the EXE (Gregg)
+-- Build a deployment package (Gregg or Toomas)
+-- Test package/installer outside web flow (All)
+-- Upload package/installer (?? Who?)
+-- Write release announcement for web site.
+
+# Server/API/Shop
+
+- https://github.com/red/web-redlake-shop
+- APIs are served by Cheyenne
+- @Warp handles it all right now
 
 
 # Web Site (Redlake DiaGrammar pages)
 
+- https://github.com/red/web-redlake
+
 ## Design
+
+- Done
 
 ## Static Content
 
+- TBD Gregg to complete
+
 ## Dynamic Content
+
+- ?? Blog entries, tutorial videos, examples
+- Videos to go on a YouTube Channel, not in the site repo
+- !! Gregg to set up Redlake YouTube channel
+- Maarten
 
 ## Shopping Cart Integration
 
+- !! Gregg to get Redlake account set up with Paddle (needs site to be ready)
+
+
 ## Deployment
+
+- TBD change to deploy from Master, not Shop branch.
+
 
 ## Hosting and Admin
 
+- GSuite
+- Email addresses: support@redlake-tech.com, noreply@redlake-tech.com, sales@redlake-tech.com, diagrammar@redlake-tech.com (Maarten or Will, are these all correct, and where do we manage creds?)
+- Docker (where does it run, who has keys?)
 
 # Shopping Cart
 
 ## External Services
+
+- Paddle.io
 
 ## Server Integration
 
 
 # Licensing
 
+Done.
+
 ## External Services
+
+- None
 
 ## Server Side
 
+- https://orders.redlake-tech.com/validate.rsp
+
 ## Client Side
 
+- DG hits https://orders.redlake-tech.com/validate.rsp
+- Key stored locally. 
 
 # Team
 
+- Gregg (PM)
+- Toomas (App Lead)
+- Maarten (Glue, Marketing)
+- Will (Server, Admin)
+- Adam (Web)
+- Bolek (Web, test)
+- Endo (Test)
+- Qingtian (Red)
