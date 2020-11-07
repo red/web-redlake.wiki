@@ -60,6 +60,14 @@ Ah, I think the first of each "two" is supposed to be a sub-header.
 
 # DiaGrammar (App)
 
+## Showstoppers
+
+- (what) (who)
+
+## TBD
+
+- (what) (who)
+
 ## Code
 
 - Toomas, with support from Qingtian for Red fixes.
@@ -106,10 +114,27 @@ Ready.
 - APIs are served by Cheyenne
 - @Warp handles it all right now
 
+## Showstoppers
+
+- (what) (who)
+
+## TBD
+
+- (what) (who)
+
 
 # Web Site (Redlake DiaGrammar pages)
 
 - https://github.com/red/web-redlake
+
+## Showstoppers
+
+- (what) (who)
+
+## TBD
+
+- (what) (who)
+
 
 ## Design
 
@@ -142,6 +167,15 @@ Ready.
 - Email addresses: support@redlake-tech.com, noreply@redlake-tech.com, sales@redlake-tech.com, diagrammar@redlake-tech.com (Maarten or Will, are these all correct, and where do we manage creds?)
 - Docker (where does it run, who has keys?)
 
+## Showstoppers
+
+- (what) (who)
+
+## TBD
+
+- (what) (who)
+
+
 # Shopping Cart
 
 ## External Services
@@ -153,7 +187,14 @@ Ready.
 
 # Licensing
 
-Done.
+## Showstoppers
+
+- (what) (who)
+
+## TBD
+
+- (what) (who)
+
 
 ## External Services
 
