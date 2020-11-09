@@ -1,9 +1,5 @@
 # DiaGrammar (App)
 
-## Showstoppers
-
-- (what) (who)
-
 # App sales flow
 End responsible: Gregg (aka "The Manager")
 
@@ -34,7 +30,7 @@ Ready.
 - Gregg, backup person will need a hardware key. See code-signing repo for details.
 - https://github.com/Redlake-Tech/code-signing
 - who: Toomas, backup Maarten, Gregg
-ACtion: hardware keys + instruction to backups
+Action: hardware keys + instruction to backups
 
 
 ## Deployment
@@ -42,6 +38,7 @@ ACtion: hardware keys + instruction to backups
 - Releases get uploaded to Paddle and get a product ID. The product and vendor id are used in the webshop pages to get to the right product: Gregg, backup Maarten
 - ?? We should maintain an historical archive. Where? Same goes for videos, and whole website. We need a file storage service for that, I think. Dropbox/OneDrive like service?
 - ?? Who does the archiving? And WHEN do we do this. I'd say, the who is less important. When: every dot release for exe, website we'll need to determine, videos - Maarten
+
 - What is the flow:
 -- Call for freeze, test (Gregg)
 -- Sign off on a build of the EXE (Gregg, Toomas)
@@ -68,7 +65,7 @@ ACtion: hardware keys + instruction to backups
 - Static website, link to order page in stead of red-lang.org
 - the final order page hangs on the "spinner" (Adam, Will)
 - redlake-tech.com paddle.io account (Gregg)
-- ??we have not given any ideas about the showstopper account
+- ??we have not given any ideas about the showstopper account - (what does this mean?)
 - who watches these inboxes?
 
 ## TBD
@@ -96,7 +93,7 @@ ACtion: hardware keys + instruction to backups
 
 ## Static Content
 
-- TBD Gregg to complete
+- TBD Gregg to complete. Who does proof reading?
 - make sure video is there and link all go to the right destination
 
 ## Dynamic Content
@@ -122,6 +119,18 @@ ACtion: hardware keys + instruction to backups
 - Email addresses: support@redlake-tech.com, noreply@redlake-tech.com, sales@redlake-tech.com, diagrammar@redlake-tech.com (Maarten or Will, are these all correct, and where do we manage creds?): Maarten says: we miss support, we all have access, but who actually watches which address?
 - Docker (where does it run, who has keys?)
 
+## TBD
+
+- (what) (who)
+
+
+# Shopping Cart
+
+## External Services
+
+- Paddle.io, G Suite
+- shopping cart: iteration II
+
 ## Showstoppers
 
 - After order, we do not go to a landing page, but see the spinner indefinitely (Will, Adam)
@@ -132,29 +141,7 @@ ACtion: hardware keys + instruction to backups
 
 ## TBD
 
-- (what) (who)
-
-
-# Shopping Cart
-
-## External Services
-
-- Paddle.io
-- shopping cart: iteration II
-
-## Server Integration
-
-
-# Licensing
-
-## Showstoppers
-
-- (what) (who)
-
-## TBD
-
-- (what) (who)
-
+- turn this list upside down, so we can lookup who is responsible and if the load is fairly balanced.
 
 ## External Services
 
@@ -173,7 +160,7 @@ ACtion: hardware keys + instruction to backups
 
 - DG hits https://orders.redlake-tech.com/validate.rsp
 - Key stored locally (cached).
-Who: TooMas
+Who: Toomas client, Will server (Maarten backup)
 
 # Team
 
