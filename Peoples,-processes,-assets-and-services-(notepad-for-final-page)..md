@@ -64,19 +64,20 @@ Ah, I think the first of each "two" is supposed to be a sub-header.
 
 - (what) (who)
 
-## TBD
 
-- (what) (who)
+# App sales flow
+
 
 ## Code
 
 - Toomas, with support from Qingtian for Red fixes.
-- ?? Backup dev
+- ?? Backup dev - let's park this until after release until we know better what's next.
 
 ## Licensing Code
 
 - Done. 
 - Uses https://orders.redlake-tech.com/validate.rsp
+
 
 ## Build
 
@@ -91,32 +92,40 @@ Ready.
 
 - Gregg, backup person will need a hardware key. See code-signing repo for details.
 - https://github.com/Redlake-Tech/code-signing
+- who: Toomas, backup Maarten, Gregg
 
 
 ## Deployment
 
-- ?? Does the release just go to Paddle, or somewhere on our server?
-- ?? We should maintain an historical archive. Where?
-- ?? Who does this?
-
+- Releases get uploaded to Paddle and get a product ID. The product and vendor id are used in the webshop pages to get to the right prododuct
+- ?? We should maintain an historical archive. Where? Same goes for videos, and whole website. We need a file storage service for that, I think. Dropbox/OneDrive like
+- ?? Who does this? And WHEN do we do this. I'd say, the who is less important. When: every dot release for exe, website we'll need to determine, videos - Maarten
 - ?? What is the flow
 -- Call for freeze, test (Gregg)
 -- Sign off on a build of the EXE (Gregg, Toomas)
 -- Gregg signs the EXE (Gregg)
 -- Build a deployment package (Gregg or Toomas)
 -- Test package/installer outside web flow (All)
--- Upload package/installer (?? Who?)
--- Write release announcement for web site.
+-- Upload package/installer (?? Who?) - redlake account owner == Greg, backup Maarten
+-- Write release announcement for web site. ??Who??
 
 # Server/API/Shop
 
 - https://github.com/red/web-redlake-shop
 - APIs are served by Cheyenne
 - @Warp handles it all right now
+- ?? where are the Dockers deployed
+- ?? who handles the email addresses in GSuite, like sales@
+- ?? are the emails complete
+
 
 ## Showstoppers
 
-- (what) (who)
+- Static website: video in place of image
+- Static website, link to order page in stead of red-lang.org
+- the final order page hangs on the "spinner" (Adam, Will)
+- redlake-tech.com paddle.io account (Gregg)
+- ??we have not given any ideas about the showstopper account
 
 ## TBD
 
