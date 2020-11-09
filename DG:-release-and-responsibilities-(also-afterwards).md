@@ -51,12 +51,12 @@ Works but still needs documentation:
 
 Most is fairly obvious but having a dozen lines is much quicker, especially when onboarding.
 
-If we get RSP working it would be nice to have a RSP page locally that simulates sending to the webhook. 
+If we get the webshow RSP working locally (or is it just me) it would be nice to have a RSP page locally that simulates sending to the webhook. 
 That way, we can test the webhook (or alert) locally when making changes.
 
 People: Will, Bolek, Maarten after docs as backup
 Status: OK, but we can only see that once the shopflow works. Note: no zipcode field, while that's being asked. Same for address.
-Why not use Cheyenne from the S~DK so we can validate the alert signature?
+Why not use Cheyenne from the SDDK so we can validate the alert signature?
 
 ### license recovery management
 
@@ -75,7 +75,7 @@ Needs @support
 Status: no showstopper, easy to clean up
 People: anyone has access to create the addresses
 
-### Hugo: no showstopper, but AFAIK we have no expertise. So we can add content, as long as we don’t want to fiddle with themes etc. Can be fixed post-release.
+### Hugo: no showstopper, but AFAIK we have no expertise. So we can add content, as long as we don’t want to fiddle with themes etc. Can be fixed post-release. Might be an issue in replacing the image with intro video. Bolek?
 
 People: -
 Status: critical.
