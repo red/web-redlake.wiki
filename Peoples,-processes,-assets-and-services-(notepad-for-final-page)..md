@@ -4,9 +4,8 @@
 
 - (what) (who)
 
-
 # App sales flow
-
+End responsible: Gregg (aka "The Manager")
 
 ## Code
 
@@ -17,6 +16,8 @@
 
 - Done. 
 - Uses https://orders.redlake-tech.com/validate.rsp
+
+Who: Will (server), Toomas client?
 
 
 ## Build
@@ -33,20 +34,21 @@ Ready.
 - Gregg, backup person will need a hardware key. See code-signing repo for details.
 - https://github.com/Redlake-Tech/code-signing
 - who: Toomas, backup Maarten, Gregg
+ACtion: hardware keys + instruction to backups
 
 
 ## Deployment
 
-- Releases get uploaded to Paddle and get a product ID. The product and vendor id are used in the webshop pages to get to the right prododuct
-- ?? We should maintain an historical archive. Where? Same goes for videos, and whole website. We need a file storage service for that, I think. Dropbox/OneDrive like
-- ?? Who does this? And WHEN do we do this. I'd say, the who is less important. When: every dot release for exe, website we'll need to determine, videos - Maarten
-- ?? What is the flow
+- Releases get uploaded to Paddle and get a product ID. The product and vendor id are used in the webshop pages to get to the right product: Gregg, backup Maarten
+- ?? We should maintain an historical archive. Where? Same goes for videos, and whole website. We need a file storage service for that, I think. Dropbox/OneDrive like service?
+- ?? Who does the archiving? And WHEN do we do this. I'd say, the who is less important. When: every dot release for exe, website we'll need to determine, videos - Maarten
+- What is the flow:
 -- Call for freeze, test (Gregg)
 -- Sign off on a build of the EXE (Gregg, Toomas)
 -- Gregg signs the EXE (Gregg)
 -- Build a deployment package (Gregg or Toomas)
 -- Test package/installer outside web flow (All)
--- Upload package/installer (?? Who?) - redlake account owner == Greg, backup Maarten
+-- Upload package/installer  - redlake account owner == Greg, backup Maarten
 -- Write release announcement for web site. ??Who??
 
 # Server/API/Shop
@@ -56,7 +58,8 @@ Ready.
 - @Warp handles it all right now
 - ?? where are the Dockers deployed
 - ?? who handles the email addresses in GSuite, like sales@
-- ?? are the emails complete
+- ?? are the emails complete (we have sales and noreply)
+
 
 
 ## Showstoppers
@@ -66,6 +69,7 @@ Ready.
 - the final order page hangs on the "spinner" (Adam, Will)
 - redlake-tech.com paddle.io account (Gregg)
 - ??we have not given any ideas about the showstopper account
+- who watches these inboxes?
 
 ## TBD
 
@@ -75,34 +79,36 @@ Ready.
 # Web Site (Redlake DiaGrammar pages)
 
 - https://github.com/red/web-redlake
-
-## Showstoppers
-
-- (what) (who)
+- Link to order page in stead of red-lang (Bole?0
+- intro video instead static image on top of page (Bole?)
 
 ## TBD
 
-- (what) (who)
+- Look at the above, make sure there are secondaries 
+- "keys" should always be accessible to a backup person
+- static/order-website integration
 
 
 ## Design
 
-- Done
+- Done. 
+- We lack Hugo expertise. Changes will be hard until someone gets trained or hired.
 
 ## Static Content
 
 - TBD Gregg to complete
+- make sure video is there and link all go to the right destination
 
 ## Dynamic Content
 
-- ?? Blog entries, tutorial videos, examples
-- Videos to go on a YouTube Channel, not in the site repo
+- Blog entries, tutorial videos, examples (Maarten): 5 blog entries and 15 videos ready, but need second iteration to support multiple grammars
+- Videos to go on a YouTube Channel, not in the site repo. Private for now. Do we have a Redlake video channel? He he, see below
 - !! Gregg to set up Redlake YouTube channel
-- Maarten
 
 ## Shopping Cart Integration
 
 - !! Gregg to get Redlake account set up with Paddle (needs site to be ready)
+- shopping cart is non-sense, best we can do is more than one copy with these one-off products. Needs research.
 
 
 ## Deployment
@@ -112,13 +118,17 @@ Ready.
 
 ## Hosting and Admin
 
-- GSuite
-- Email addresses: support@redlake-tech.com, noreply@redlake-tech.com, sales@redlake-tech.com, diagrammar@redlake-tech.com (Maarten or Will, are these all correct, and where do we manage creds?)
+- G Suite
+- Email addresses: support@redlake-tech.com, noreply@redlake-tech.com, sales@redlake-tech.com, diagrammar@redlake-tech.com (Maarten or Will, are these all correct, and where do we manage creds?): Maarten says: we miss support, we all have access, but who actually watches which address?
 - Docker (where does it run, who has keys?)
 
 ## Showstoppers
 
-- (what) (who)
+- After order, we do not go to a landing page, but see the spinner indefinitely (Will, Adam)
+- Minimal docs on how to deploy the dockers
+- static website in place as described above
+- localhost (dev) shop workflow gives errors/blank pages. Needs fixing, as we can't develop/bug fix this way
+- acquire Redlake Paddle account
 
 ## TBD
 
@@ -130,6 +140,7 @@ Ready.
 ## External Services
 
 - Paddle.io
+- shopping cart: iteration II
 
 ## Server Integration
 
@@ -147,16 +158,22 @@ Ready.
 
 ## External Services
 
-- None
+- G Suite
+- Paddle
+- Github
+- Notes
+- <wherever> the docker container run.
 
-## Server Side
 
-- https://orders.redlake-tech.com/validate.rsp
+## Server Side license validation
+
+- https://orders.redlake-tech.com/validate.rsp- Will
 
 ## Client Side
 
 - DG hits https://orders.redlake-tech.com/validate.rsp
-- Key stored locally. 
+- Key stored locally (cached).
+Who: TooMas
 
 # Team
 
