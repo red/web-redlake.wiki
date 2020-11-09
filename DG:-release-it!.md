@@ -52,7 +52,7 @@ Action: hardware keys + instruction to backups
 
 - https://github.com/red/web-redlake-shop
 - APIs are served by Cheyenne
-- @Warp handles it all right now
+- @Warp handles it all right now - BACKUP needed.
 - ?? where are the Dockers deployed
 - ?? who handles the email addresses in GSuite, like sales@
 - ?? are the emails complete (we have sales and noreply)
@@ -68,16 +68,12 @@ Action: hardware keys + instruction to backups
 - ??we have not given any ideas about the showstopper account - (what does this mean?)
 - who watches these inboxes?
 
-## TBD
-
-- (what) (who)
-
 
 # Web Site (Redlake DiaGrammar pages)
 
 - https://github.com/red/web-redlake
-- Link to order page in stead of red-lang (Bole?0
-- intro video instead static image on top of page (Bole?)
+- Link to order page instead of red-lang (Bolek?)
+- intro video instead static image on top of page (Bolek?)
 
 ## TBD
 
@@ -93,7 +89,7 @@ Action: hardware keys + instruction to backups
 
 ## Static Content
 
-- TBD Gregg to complete. Who does proof reading?
+- TBD Gregg to complete. Who does proofreading?
 - make sure video is there and link all go to the right destination
 
 ## Dynamic Content
@@ -119,29 +115,24 @@ Action: hardware keys + instruction to backups
 - Email addresses: support@redlake-tech.com, noreply@redlake-tech.com, sales@redlake-tech.com, diagrammar@redlake-tech.com (Maarten or Will, are these all correct, and where do we manage creds?): Maarten says: we miss support, we all have access, but who actually watches which address?
 - Docker (where does it run, who has keys?)
 
-## TBD
-
-- (what) (who)
-
-
 # Shopping Cart
 
 ## External Services
 
-- Paddle.io, G Suite
+- Paddle.io, G Suite, mailgun
 - shopping cart: iteration II
 
 ## Showstoppers
 
 - After order, we do not go to a landing page, but see the spinner indefinitely (Will, Adam)
-- Minimal docs on how to deploy the dockers
-- static website in place as described above
-- localhost (dev) shop workflow gives errors/blank pages. Needs fixing, as we can't develop/bug fix this way
-- acquire Redlake Paddle account
+- Minimal docs on how to deploy the dockers (Will)
+- static website in place as described above (??)
+- localhost (dev) shop workflow gives errors/blank pages. Needs fixing, as we can't develop/bug fix this way (Will?)
+- acquire Redlake Paddle account (Gregg)
 
 ## TBD
 
-- turn this list upside down, so we can lookup who is responsible and if the load is fairly balanced.
+- turn this list upside down, so we can lookup who is responsible for what and if the load is fairly balanced.
 
 ## External Services
 
@@ -149,19 +140,19 @@ Action: hardware keys + instruction to backups
 - Paddle
 - Github
 - Notes
-- <wherever> the docker container run.
+- <wherever> the docker container run
+- mailgun
 
 
 ## Server Side license validation
 
-- https://orders.redlake-tech.com/validate.rsp- Will
+- https://orders.redlake-tech.com/validate.rsp- Will (Maarten backup)
 
 ## Client Side
 
 - DG hits https://orders.redlake-tech.com/validate.rsp
 - Key stored locally (cached).
-Who: Toomas client, Will server (Maarten backup)
-
+Who: Toomas client
 # Team
 
 - Gregg (PM)
