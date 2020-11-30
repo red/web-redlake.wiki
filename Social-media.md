@@ -6,7 +6,7 @@ TBD: content, preferably a scheme.
 We have it.
 TBD: content, preferably a scheme.
 
-## Instagram channel
+## Instagram channel (Insta has business accounts).
 Needs research
 Probably: content, preferably a scheme.
 Found so far:
